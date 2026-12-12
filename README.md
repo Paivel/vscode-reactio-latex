@@ -6,6 +6,19 @@ which builds the document and shows the PDF.
 
 ![A LaTeX document in VS Code with a Reactio Draw scheme: the compound number and figure on hover, Edit in Reactio Draw above the figure, and the built PDF](images/readme.png)
 
+## Install
+
+- **VS Code:** install [Reactio Draw figures for LaTeX](https://marketplace.visualstudio.com/items?itemName=paivel.reactio-latex)
+  from the Visual Studio Marketplace, or search for *Reactio Draw figures for LaTeX* in the Extensions view
+  (Ctrl+Shift+X / Cmd+Shift+X), or run `code --install-extension paivel.reactio-latex`.
+- **Cursor, VSCodium and other editors built on VS Code:** download `reactio-latex-<version>.vsix` from
+  [Releases](https://github.com/Paivel/vscode-reactio-latex/releases) and choose **Install from VSIX…** in the Extensions
+  view's `…` menu.
+
+You also need [Reactio Draw](https://github.com/Paivel/reactio-draw/releases) (for Copy for LaTeX and Edit in Reactio
+Draw) and [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) (to build the
+document and show the PDF).
+
 ## Paste a figure with its files
 
 In Reactio Draw, use **Copy for LaTeX**. In a `.tex` file, paste (Cmd+V / Ctrl+V):
